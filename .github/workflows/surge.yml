@@ -26,4 +26,10 @@ jobs:
             SURGE_TOKEN=$(curl -s -X POST -u "$SURGE_LOGIN:$SURGE_PASSWORD" https://surge.surge.sh/token | python3 -c "import sys,json;print(json.load(sys.stdin)['token'])")
             export SURGE_TOKEN
           fi
-          npx --yes surge ./dist caddih.surge.sh
+          if npx --yes surge ./dist caddih.surge.sh; then
+            echo "Publié sur https://caddih.surge.sh"
+          else
+            echo "caddih.surge.sh appartient à un autre compte : publication de secours"
+            npx --yes surge ./dist caddih-cameroun.surge.sh
+            echo "Publié sur https://caddih-cameroun.surge.sh"
+          fi
