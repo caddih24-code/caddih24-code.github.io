@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CADDIH – Association humanitaire à Garoua, Cameroun</title>
-<meta name="description" content="CADDIH, association déclarée à Garoua (Nord Cameroun) : soutien scolaire aux élèves vulnérables, reboisement, salubrité, santé communautaire et centre d'accueil pour femmes à Bockle.">
+<title>CADDIH – Devenez volontaire à Garoua | Association humanitaire au Cameroun</title>
+<meta name="description" content="Rejoignez CADDIH, association déclarée à Garoua (Nord Cameroun) : 207 élèves équipés, reboisement, salubrité, santé communautaire. 2 heures par mois suffisent pour changer votre quartier.">
 <link rel="canonical" href="https://caddih24-code.github.io/">
 <link rel="icon" href="favicon.png">
 <meta property="og:title" content="CADDIH – Nous sensibilisons par les actes">
-<meta property="og:description" content="Association humanitaire de volontaires à Garoua, Cameroun. 207 élèves équipés à la rentrée 2026.">
+<meta property="og:description" content="207 élèves équipés à la rentrée 2026. Rejoignez les volontaires de Garoua.">
 <meta property="og:image" content="https://caddih24-code.github.io/img/hero-espace-vert.jpg">
 <meta property="og:type" content="website">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"NGO","name":"CADDIH – Cœur d'Appui pour le Développement, la Dignité et l'Intégrité de l'Humain","alternateName":"CADDIH","url":"https://caddih24-code.github.io/","logo":"https://caddih24-code.github.io/img/logo-cachet.png","email":"caddih24@gmail.com","telephone":"+237699899843","address":{"@type":"PostalAddress","streetAddress":"Chefferie traditionnelle de 3e degré de Sanguéré Paul","addressLocality":"Garoua III","addressRegion":"Nord","addressCountry":"CM"},"sameAs":["https://www.facebook.com/profile.php?id=61571437178495"]}
 </script>
+<script type="application/ld+json" id="faqld"></script>
 <style>
 :root{--navy:#0B1F8F;--blue:#3B3FE6;--ink:#1a1d2e;--muted:#5b6075;--soft:#eef0fb;--green:#1f8a4c;--r:14px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -57,6 +58,20 @@ table{width:100%;border-collapse:collapse}td{padding:10px;border-bottom:1px soli
 .note{background:#fff7e6;border-left:4px solid #f0a500;padding:12px 16px;border-radius:8px;font-size:.95rem}
 footer{background:var(--navy);color:#dfe3ff;padding:34px 0;font-size:.9rem}footer a{color:#fff}
 .legal{opacity:.85;margin-top:8px}
+
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:.92rem;opacity:.95}
+.trust span::before{content:"✓ ";font-weight:800}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:860px){.steps{grid-template-columns:1fr}}
+.steps .card::before{counter-increment:s;content:counter(s);display:inline-flex;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:8px}
+.cmp{overflow-x:auto}.cmp table{min-width:640px;background:#fff;border-radius:var(--r)}.cmp th{background:var(--navy);color:#fff;padding:12px;text-align:left}.cmp td:first-child{width:auto}
+.urg{background:linear-gradient(90deg,var(--navy),var(--blue));color:#fff;border-radius:var(--r);padding:26px}.urg h2,.urg h3{color:#fff}
+.urg .grid3 .card{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#fff}.urg .card h3{color:#fff}
+.bar{position:relative}.prog{height:14px;background:rgba(255,255,255,.25);border-radius:99px;overflow:hidden;margin:10px 0}.prog i{display:block;height:100%;width:69%;background:#fff}
+details{background:#fff;border:1px solid #e2e5f5;border-radius:12px;padding:14px 18px;margin-bottom:10px}summary{font-weight:700;color:var(--navy);cursor:pointer}
+form.vol{display:grid;gap:12px;max-width:560px}form.vol label{font-weight:600;font-size:.95rem}
+form.vol input,form.vol select{width:100%;padding:12px;font-size:16px;border:1px solid #c9cdea;border-radius:10px}
+.sticky-cta{position:fixed;bottom:14px;right:14px;z-index:30;background:#25D366;color:#fff;font-weight:800;padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.ba{position:relative}.ba b{position:absolute;top:10px;left:10px;background:#fff;color:var(--navy);padding:3px 10px;border-radius:99px;font-size:.8rem}
 </style>
 </head>
 <body>
@@ -64,205 +79,210 @@ footer{background:var(--navy);color:#dfe3ff;padding:34px 0;font-size:.9rem}foote
   <a class="brand" href="#top"><img src="img/logo-cachet.png" alt="Cachet CADDIH">CADDIH</a>
   <button class="burger" aria-label="Menu" onclick="document.getElementById('m').classList.toggle('open')">☰</button>
   <nav><ul id="m" onclick="this.classList.remove('open')">
-    <li><a href="#actions">Nos actions</a></li><li><a href="#actualites">Actualités</a></li><li><a href="#poles">Organisation</a></li>
-    <li><a href="#bockle">Centre de Bockle</a></li><li><a href="#soutenir">Soutenir</a></li><li><a href="#transparence">Transparence</a></li><li><a href="#contact">Contact</a></li>
+    <li><a href="#preuves">Nos résultats</a></li><li><a href="#agir">Agir</a></li><li><a href="#actualites">Actualités</a></li>
+    <li><a href="#bockle">Centre de Bockle</a></li><li><a href="#faq">Questions</a></li><li><a href="#rejoindre"><b style="color:var(--blue)">Je m'engage</b></a></li>
   </ul></nav>
 </div></header>
 
 <div class="hero" id="top"><div class="wrap">
-  <div class="kicker">Association humanitaire · Garoua, Cameroun</div>
-  <h1>Nous sensibilisons<br>par les actes.</h1>
-  <p>CADDIH, Cœur d'Appui pour le Développement, la Dignité et l'Intégrité de l'Humain, réunit des volontaires qui nettoient les marchés et les centres de santé, plantent des arbres, équipent les élèves vulnérables et tournent des courts métrages pour changer les comportements.</p>
-  <a class="btn w" href="#contact">Devenir volontaire</a><a class="btn o" href="#bockle">Soutenir le centre de Bockle</a>
+  <div class="kicker">Association humanitaire · Garoua, Nord Cameroun</div>
+  <h1>Deux heures par mois.<br>Un quartier qui change.</h1>
+  <p>À Garoua, des élèves vont en classe sans cahier, des marchés croulent sous les déchets et les collines perdent leurs arbres. Les volontaires de CADDIH ne font pas de discours : ils agissent, et le quartier suit leur exemple.</p>
+  <a class="btn w" href="#rejoindre">Je deviens volontaire</a><a class="btn o" href="#agir">Je soutiens autrement</a>
+  <div class="trust"><span>Association déclarée · Récépissé n°151 du 09/12/2024</span><span>207 élèves équipés à la rentrée 2026</span><span>7 écoles publiques</span><span>Comptes rendus après chaque action</span></div>
 </div></div>
 
 <div class="wrap"><div class="stats">
-  <div class="stat"><b>207</b><span>élèves équipés à la rentrée 2026, contre 93 à la rentrée 2025</span></div>
-  <div class="stat"><b>7</b><span>écoles publiques bénéficiaires</span></div>
-  <div class="stat"><b>5</b><span>pôles d'action, chacun avec son responsable</span></div>
-  <div class="stat"><b>6 750 m²</b><span>de terrain pour le futur centre d'accueil de Bockle</span></div>
+  <div class="stat"><b>×2,2</b><span>élèves équipés en un an : 93 à la rentrée 2025, 207 à la rentrée 2026</span></div>
+  <div class="stat"><b>7</b><span>écoles publiques bénéficiaires de Garoua et environs</span></div>
+  <div class="stat"><b>Chaque mois</b><span>une sortie de salubrité dans un lieu public</span></div>
+  <div class="stat"><b>5</b><span>pôles d'action, chacun avec un responsable</span></div>
 </div></div>
 
-<section id="actions"><div class="wrap">
-  <div class="kicker" style="color:var(--blue)">Sensibiliser par l'exemple</div>
-  <h2>Le meilleur discours, c'est un marché propre</h2>
-  <p class="lead">Plutôt que de dire aux habitants ce qu'il faut faire, nos volontaires le font devant eux. Balais, râteaux et brouettes à la main, ils assainissent les lieux que tout le monde partage.</p>
-  <div class="tags"><span>Marchés</span><span>Bâtiments publics</span><span>Centres de santé intégrés</span><span>Espaces verts</span><span>Rues et caniveaux</span></div>
-  <div class="grid2" style="margin-top:24px">
-    <figure><img src="img/marche-avant.jpg" alt="Marché avant le passage des volontaires" loading="lazy"><figcaption>Avant</figcaption></figure>
-    <figure><img src="img/marche-pendant.jpg" alt="Volontaires nettoyant le marché" loading="lazy"><figcaption>Pendant le passage des volontaires</figcaption></figure>
+<section><div class="wrap grid2">
+  <div>
+    <div class="kicker" style="color:var(--blue)">Pourquoi nous</div>
+    <h2>Nous sensibilisons par les actes</h2>
+    <p class="lead">Un discours s'oublie. Un marché nettoyé devant tout le monde, un élève qui reçoit ses cahiers, une colline replantée : ça, les gens le voient, et ils s'y mettent à leur tour.</p>
+    <p>C'est le principe de CADDIH, Cœur d'Appui pour le Développement, la Dignité et l'Intégrité de l'Humain : des jeunes et des femmes de Garoua qui protègent, scolarisent, assainissent et reverdissent leur communauté.</p>
+    <a class="btn b" href="#rejoindre">Rejoindre l'équipe</a>
   </div>
-  <div class="grid3" style="margin-top:18px">
-    <figure><img src="img/caniveaux.jpg" alt="Curage des caniveaux" loading="lazy"><figcaption>Curage des caniveaux</figcaption></figure>
-    <figure><img src="img/centre-sante.jpg" alt="Nettoyage d'un centre de santé intégré" loading="lazy"><figcaption>Centre de santé intégré</figcaption></figure>
-    <figure><img src="img/batiment-public.jpg" alt="Nettoyage d'un bâtiment public" loading="lazy"><figcaption>Bâtiment public</figcaption></figure>
-  </div>
+  <figure><img src="img/hero-espace-vert.jpg" alt="Volontaires CADDIH à l'espace vert de Garoua III"><figcaption>Nos volontaires à l'espace vert de Garoua III</figcaption></figure>
 </div></section>
 
 <section class="alt"><div class="wrap">
-  <div class="kicker" style="color:var(--blue)">Courts métrages</div>
-  <h2>Nos films de sensibilisation</h2>
-  <p class="lead">L'équipe de CADDIH écrit, joue et tourne régulièrement des courts métrages à Garoua, avec les habitants, pour atteindre ceux que les discours ne touchent pas.</p>
-  <div class="grid3">
-    <div class="card"><h3><span class="num">1</span>L'addiction à la drogue</h3><p>Montrer aux jeunes où mène la dépendance, et qu'il existe une autre voie.</p></div>
-    <div class="card"><h3><span class="num">2</span>Le reboisement</h3><p>Faire comprendre pourquoi chaque arbre planté protège nos terres et notre climat.</p></div>
-    <div class="card"><h3><span class="num">3</span>L'insalubrité</h3><p>Relier les déchets dans la rue aux maladies et à la dignité du quartier.</p></div>
+  <div class="kicker" style="color:var(--blue)">Ce que vous y gagnez</div>
+  <h2>Être volontaire chez CADDIH, c'est…</h2>
+  <div class="grid4">
+    <div class="card"><h3>Voir le résultat</h3><p>À la fin d'une sortie, le lieu a changé. Vous voyez votre impact le jour même.</p></div>
+    <div class="card"><h3>Apprendre</h3><p>Organisation d'actions, sensibilisation, tournage de courts métrages, travail en équipe.</p></div>
+    <div class="card"><h3>Appartenir</h3><p>Une équipe de jeunes et de femmes engagés, reconnaissables à leur gilet CADDIH.</p></div>
+    <div class="card"><h3>Choisir</h3><p>Éducation, climat, salubrité, santé ou protection : vous rejoignez le pôle qui vous parle.</p></div>
   </div>
-  <p>D'autres thèmes suivront. Les films seront diffusés sur notre chaîne YouTube et sur notre page Facebook.</p>
-  <a class="btn b" href="https://www.facebook.com/profile.php?id=61571437178495" target="_blank" rel="noopener">Voir nos vidéos sur Facebook</a>
+</div></section>
+
+<section id="preuves"><div class="wrap">
+  <div class="kicker" style="color:var(--blue)">Les preuves</div>
+  <h2>Avant, pendant, après : jugez par vous-même</h2>
+  <p class="lead">« Chaque geste compte, et chaque geste est prouvé. » Nous montrons le terrain tel qu'il est.</p>
+  <div class="grid2">
+    <figure class="ba"><b>Avant</b><img src="img/marche-avant.jpg" alt="Marché avant le passage des volontaires" loading="lazy"></figure>
+    <figure class="ba"><b>Pendant</b><img src="img/marche-pendant.jpg" alt="Volontaires nettoyant le marché" loading="lazy"></figure>
+  </div>
+  <div class="grid4" style="margin-top:18px">
+    <figure><img src="img/ecole-babla.jpg" alt="Distribution à l'école publique de Babla" loading="lazy"><figcaption>Remise de fournitures à l'école de Babla</figcaption></figure>
+    <figure><img src="img/plantation-collines.jpg" alt="Plantation sur les collines" loading="lazy"><figcaption>Reboisement des collines</figcaption></figure>
+    <figure><img src="img/causerie-femmes.jpg" alt="Causerie santé avec les femmes" loading="lazy"><figcaption>Causerie santé avec les femmes</figcaption></figure>
+    <figure><img src="img/centre-sante.jpg" alt="Nettoyage d'un centre de santé" loading="lazy"><figcaption>Centre de santé intégré</figcaption></figure>
+  </div>
+  <p style="margin-top:16px"><b>Écoles bénéficiaires :</b> EP Harandé-Lobi, Babla 1, Babla 2, Mayo-Dadi, Badoudi, Djalingo et Kismatari.</p>
+</div></section>
+
+<!-- TÉMOIGNAGES : section masquée tant que nous n'avons pas de vrais témoignages, avec l'accord écrit des personnes.
+<section class="alt" id="temoignages"><div class="wrap"><h2>Ils en parlent</h2><div class="grid3">
+  <div class="card"><p>« … »</p><b>Prénom, rôle</b></div>
+</div></div></section> -->
+
+<section class="alt"><div class="wrap">
+  <div class="kicker" style="color:var(--blue)">C'est simple</div>
+  <h2>Rejoindre CADDIH en 3 étapes</h2>
+  <div class="steps">
+    <div class="card"><h3>Vous nous écrivez</h3><p>Remplissez le petit formulaire en bas de page. Il ouvre WhatsApp avec votre message déjà prêt.</p></div>
+    <div class="card"><h3>Vous choisissez votre pôle</h3><p>Nous vous appelons pour vous présenter les pôles et les prochaines activités.</p></div>
+    <div class="card"><h3>Vous venez à la prochaine sortie</h3><p>Gilet, gants et outils sont fournis. Vous venez comme vous êtes, l'équipe vous accueille.</p></div>
+  </div>
+</div></section>
+
+<section id="agir"><div class="wrap">
+  <div class="kicker" style="color:var(--blue)">Choisissez votre façon d'agir</div>
+  <h2>Il y a une place pour chacun</h2>
+  <div class="cmp"><table>
+    <tr><th>Vous êtes…</th><th>Vous donnez</th><th>Vous recevez</th><th></th></tr>
+    <tr><td><b>Habitant de Garoua</b><br>Volontaire</td><td>2 heures par mois ou plus</td><td>Une équipe, des actions concrètes, l'expérience du terrain</td><td><a class="btn b" href="#rejoindre">Je m'engage</a></td></tr>
+    <tr><td><b>Particulier ou diaspora</b><br>Parrain d'un élève</td><td>La rentrée d'un élève : kit et suivi</td><td>La liste des écoles servies, le nombre d'élèves, des photos</td><td><a class="btn b" href="https://wa.me/237699899843?text=Bonjour%20CADDIH%2C%20je%20souhaite%20parrainer%20un%20%C3%A9l%C3%A8ve." target="_blank" rel="noopener">Je parraine</a></td></tr>
+    <tr><td><b>Entreprise</b><br>Entreprise solidaire</td><td>Mécénat financier ou en nature : kits, plants, matériel</td><td>La visibilité de votre logo et un rapport d'impact</td><td><a class="btn b" href="mailto:caddih24@gmail.com?subject=Partenariat%20entreprise%20solidaire">Écrire</a></td></tr>
+    <tr><td><b>Fondation ou bailleur</b><br>Partenaire de projet</td><td>Un projet : rentrée solidaire, reboisement, centre de Bockle</td><td>Un accord écrit, un compte rendu avec justificatifs</td><td><a class="btn b" href="mailto:caddih24@gmail.com?subject=Demande%20de%20dossier%20de%20projet">Demander un dossier</a></td></tr>
+  </table></div>
+</div></section>
+
+<section><div class="wrap"><div class="urg">
+  <div class="kicker">Maintenant</div>
+  <h2>Rentrée 2027 : 300 élèves à accompagner</h2>
+  <p>Nous avons équipé 207 élèves à la rentrée 2026. Pour la rentrée 2027, notre objectif est de 300 élèves accompagnés et suivis. Il manque encore 93 élèves à prendre en charge.</p>
+  <div class="prog" role="progressbar" aria-valuenow="207" aria-valuemin="0" aria-valuemax="300"><i></i></div>
+  <p style="font-size:.9rem;opacity:.9">207 sur 300 · niveau de la rentrée 2026</p>
+  <div class="grid3" style="margin-top:14px">
+    <div class="card"><h3>5 décembre</h3><p>Journée internationale des volontaires : le bon jour pour nous rejoindre.</p></div>
+    <div class="card"><h3>25 nov. – 10 déc.</h3><p>16 jours d'activisme contre les violences faites aux femmes.</p></div>
+    <div class="card"><h3>Juillet-août 2027</h3><p>Prochaine campagne de reboisement, pendant la saison des pluies.</p></div>
+  </div>
+  <a class="btn w" href="#rejoindre">Je rejoins l'équipe</a><a class="btn o" href="https://wa.me/237699899843?text=Bonjour%20CADDIH%2C%20je%20souhaite%20soutenir%20la%20rentr%C3%A9e%202027." target="_blank" rel="noopener">Je soutiens la rentrée 2027</a>
+</div></div></section>
+
+<section id="actualites" class="alt"><div class="wrap">
+  <div class="kicker" style="color:var(--blue)">CADDIH Infos</div>
+  <h2>Actualités</h2>
+  <div class="news">
+    <!-- NOUVELLE ACTUALITÉ : copier un bloc <article> et le placer en premier -->
+    <article><img src="img/info-rentree-2026.jpg" alt="207 élèves équipés pour la rentrée 2026" loading="lazy"><div class="in"><div class="date">Rentrée 2026</div><h3>207 élèves vulnérables équipés</h3><p>Cahiers, stylos, crayons et ardoises remis par nos volontaires dans 7 écoles publiques, contre 93 élèves l'année précédente.</p></div></article>
+    <article><img src="img/info-reboisement-2026.jpg" alt="Fin de la campagne de reboisement 2026" loading="lazy"><div class="in"><div class="date">Saison des pluies 2026</div><h3>Fin de la campagne de reboisement</h3><p>La campagne 2026 s'est achevée avec les enfants de l'école coranique, sur le terrain de la grande mosquée.</p></div></article>
+    <article><img src="img/ramassage-marche.jpg" alt="Ramassage des déchets au marché" loading="lazy"><div class="in"><div class="date">Chaque mois</div><h3>Sortie de salubrité</h3><p>Marchés, centres de santé et caniveaux de Garoua III : un lieu public assaini chaque mois.</p></div></article>
+  </div>
 </div></section>
 
 <section><div class="wrap">
-  <div class="kicker" style="color:var(--blue)">Éducation</div>
-  <h2>Soutien scolaire aux élèves vulnérables</h2>
-  <p class="lead">Chaque rentrée, nos volontaires apportent cahiers, stylos, crayons et ardoises aux élèves dont les familles ne peuvent pas les acheter. Ils chargent les cartons sur des motos et remettent eux-mêmes les fournitures dans les écoles.</p>
-  <div class="grid4">
-    <figure><img src="img/fournitures-moto.jpg" alt="Fournitures transportées à moto" loading="lazy"><figcaption>Les fournitures partent à moto</figcaption></figure>
-    <figure><img src="img/ecole-babla.jpg" alt="Distribution à l'école publique de Babla" loading="lazy"><figcaption>À l'école publique de Babla</figcaption></figure>
-    <figure><img src="img/preparation-lots.jpg" alt="Préparation des lots de fournitures" loading="lazy"><figcaption>La préparation des lots</figcaption></figure>
-    <figure><img src="img/remise-eleve.jpg" alt="Remise des fournitures à un élève" loading="lazy"><figcaption>La remise à chaque élève</figcaption></figure>
-  </div>
-  <p style="margin-top:18px"><b>Écoles bénéficiaires :</b> EP Harandé-Lobi, Babla 1, Babla 2, Mayo-Dadi, Badoudi, Djalingo et Kismatari.</p>
-  <p>Notre objectif : <b>300 élèves</b> accompagnés et suivis à la rentrée 2027. Un don de fournitures ou un parrainage d'élève nous y aide.</p>
-</div></section>
-
-<section class="alt"><div class="wrap">
-  <div class="kicker" style="color:var(--blue)">Nos autres actions</div>
-  <h2>Reboiser et soigner la communauté</h2>
-  <div class="grid2">
-    <div class="card"><div class="date">Climat</div><h3>De la pépinière à la colline</h3><p>Nos volontaires préparent les plants, les remettent aux familles et les mettent en terre sur les terrains dégradés. Nous comptons les arbres survivants à 6 et 12 mois. Les parrainages d'arbres permettent d'étendre chaque campagne.</p><img src="img/plantation-collines.jpg" alt="Plantation sur les collines de la Bénoué" loading="lazy" style="border-radius:10px"></div>
-    <div class="card"><div class="date">Santé communautaire</div><h3>Causeries et sensibilisation</h3><p>Nous animons des causeries avec les femmes et les familles dans les centres de santé, comme à Babla, aux côtés du personnel soignant : paludisme, tuberculose, hygiène des mains, eau saine.</p><img src="img/causerie-femmes.jpg" alt="Causerie santé avec les femmes" loading="lazy" style="border-radius:10px"></div>
-  </div>
-</div></section>
-
-<section id="actualites"><div class="wrap">
-  <div class="kicker" style="color:var(--blue)">CADDIH Infos</div>
-  <h2>Actualités</h2>
-  <p class="lead">Nos dernières actions sur le terrain, mises à jour régulièrement.</p>
-  <div class="news">
-    <!-- NOUVELLE ACTUALITÉ : copier un bloc <article> ci-dessous et le placer en premier -->
-    <article><img src="img/info-rentree-2026.jpg" alt="207 élèves équipés pour la rentrée 2026" loading="lazy"><div class="in"><div class="date">Rentrée 2026</div><h3>207 élèves vulnérables équipés</h3><p>Cahiers, stylos, crayons et ardoises remis par nos volontaires dans 7 écoles publiques, contre 93 élèves l'année précédente.</p></div></article>
-    <article><img src="img/info-reboisement-2026.jpg" alt="Fin de la campagne de reboisement 2026" loading="lazy"><div class="in"><div class="date">Saison des pluies 2026</div><h3>Fin de la campagne de reboisement</h3><p>La campagne 2026 s'est achevée avec les enfants de l'école coranique, sur le terrain de la grande mosquée.</p></div></article>
-    <article><img src="img/ramassage-marche.jpg" alt="Ramassage des déchets au marché" loading="lazy"><div class="in"><div class="date">Chaque mois</div><h3>Sortie de salubrité</h3><p>Marchés, centres de santé et caniveaux de Garoua III : nos volontaires assainissent un lieu public chaque mois.</p></div></article>
-  </div>
-  <h3 style="margin-top:36px">Sur le terrain</h3>
-  <div class="grid4">
-    <figure><img src="img/reboisement-2026.jpg" alt="Campagne de reboisement 2026" loading="lazy"><figcaption>Campagne de reboisement 2026</figcaption></figure>
-    <figure><img src="img/causerie-sante.jpg" alt="Causerie santé" loading="lazy"><figcaption>Causerie santé avec les femmes</figcaption></figure>
-    <figure><img src="img/remise-plants.jpg" alt="Remise de plants aux familles" loading="lazy"><figcaption>Remise de plants aux familles</figcaption></figure>
-    <figure><img src="img/equipe-centre-sante.jpg" alt="Équipe au centre de santé intégré" loading="lazy"><figcaption>Équipe au centre de santé intégré</figcaption></figure>
-    <figure><img src="img/reunion-sensibilisation.jpg" alt="Réunion de sensibilisation" loading="lazy"><figcaption>Réunion de sensibilisation</figcaption></figure>
-    <figure><img src="img/mise-en-terre.jpg" alt="Mise en terre sur les collines" loading="lazy"><figcaption>Mise en terre sur les collines</figcaption></figure>
-    <figure><img src="img/pepiniere.jpg" alt="Préparation des plants" loading="lazy"><figcaption>Préparation des plants</figcaption></figure>
-    <figure><img src="img/hero-espace-vert.jpg" alt="Volontaires à l'espace vert de Garoua III" loading="lazy"><figcaption>Espace vert de Garoua III</figcaption></figure>
-  </div>
-</div></section>
-
-<section id="poles" class="alt"><div class="wrap">
-  <div class="kicker" style="color:var(--blue)">Notre organisation</div>
+  <div class="kicker" style="color:var(--blue)">Nos domaines</div>
   <h2>5 pôles, un responsable par pôle</h2>
-  <p class="lead">Chaque pôle a un responsable, une équipe de volontaires, un plan annuel, 3 indicateurs et un rapport trimestriel. La coordination relie les pôles au bureau exécutif, sous le contrôle de l'assemblée générale.</p>
   <div class="grid3">
-    <div class="card pole"><h3>1. Protection</h3><p>Accompagner les filles-mères et les femmes victimes de violence vers l'autonomie, dans le respect de leur sécurité et de leur confidentialité.</p></div>
-    <div class="card pole"><h3>2. Éducation</h3><p>Maintenir à l'école les élèves vulnérables : kits, suivi des notes, aide aux actes de naissance, cours de soutien.</p></div>
-    <div class="card pole"><h3>3. Jeunesse et volontariat</h3><p>Faire du volontariat une école de citoyenneté : 12 sorties de salubrité par an, formations et attestations.</p></div>
-    <div class="card pole"><h3>4. Eau, hygiène et santé</h3><p>Puits traités et protégés, causeries sur le paludisme, la tuberculose et l'hygiène des mains.</p></div>
-    <div class="card pole"><h3>5. Climat et reboisement</h3><p>Pépinière communautaire, un arbre fruitier par foyer, objectif de 70 % de plants survivants.</p></div>
-    <div class="card pole"><h3>Temps forts de l'année</h3><ul class="cal" style="padding-left:18px;margin:0">
-      <li><b>8 mars</b> · Droits des femmes</li><li><b>25 avril</b> · Journée du paludisme</li><li><b>5 juin</b> · Environnement</li>
-      <li><b>Juillet-août</b> · Reboisement</li><li><b>Septembre</b> · Rentrée solidaire</li><li><b>25 nov.–10 déc.</b> · 16 jours contre les violences</li></ul></div>
+    <div class="card pole"><h3>1. Protection</h3><p>Accompagner les filles-mères et les femmes victimes de violence vers l'autonomie, en toute confidentialité.</p></div>
+    <div class="card pole"><h3>2. Éducation</h3><p>Maintenir à l'école les élèves vulnérables : kits, suivi des notes, cours de soutien.</p></div>
+    <div class="card pole"><h3>3. Jeunesse et volontariat</h3><p>12 sorties de salubrité par an, des formations, l'apprentissage de la citoyenneté.</p></div>
+    <div class="card pole"><h3>4. Eau, hygiène et santé</h3><p>Puits protégés, causeries sur le paludisme, la tuberculose et l'hygiène des mains.</p></div>
+    <div class="card pole"><h3>5. Climat et reboisement</h3><p>Pépinière communautaire, un arbre fruitier par foyer, 70 % de plants survivants visés.</p></div>
+    <div class="card pole"><h3>Courts métrages</h3><p>Des films tournés avec les habitants sur la drogue, le reboisement et l'insalubrité. <a href="https://www.facebook.com/profile.php?id=61571437178495" target="_blank" rel="noopener">Les voir sur Facebook</a></p></div>
   </div>
 </div></section>
 
-<section id="bockle"><div class="wrap">
-  <div class="kicker" style="color:var(--blue)">Projet phare</div>
-  <h2>Le centre d'accueil CADDIH de Bockle</h2>
-  <p class="lead"><i>« Berceau de l'espoir : là où renaissent les femmes oubliées »</i><br>Un lieu pour se mettre à l'abri, se soigner, se former et reprendre sa vie en main. Les plans sont prêts ; nous cherchons des partenaires pour construire, tranche par tranche. Coût estimé : environ 250 millions de FCFA. Terrain : immatriculation en cours.</p>
-  <div class="grid2">
-    <div>
-      <h3>Pour qui ?</h3>
-      <ul><li>Filles-mères et jeunes mères vulnérables</li><li>Femmes victimes de violences</li><li>Veuves et femmes abandonnées</li><li>Femmes malades ou en situation de handicap</li></ul>
-      <h3>Ce que nous allons bâtir</h3>
-      <table>
-        <tr><td>Accueil</td><td>Guérite et bloc administratif</td></tr><tr><td>Vie commune</td><td>Salle polyvalente</td></tr>
-        <tr><td>Santé</td><td>Infirmerie et propharmacie</td></tr><tr><td>Hébergement</td><td>Deux dortoirs</td></tr>
-        <tr><td>Repas</td><td>Réfectoire, salle à manger, cuisine</td></tr><tr><td>Logistique</td><td>Cuisine externe et magasin</td></tr>
-        <tr><td>Hygiène et eau</td><td>Deux blocs toilettes, château d'eau</td></tr><tr><td>Site</td><td>Parking, allées, espaces verts</td></tr>
-      </table>
-      <p class="note" style="margin-top:16px"><b>Protection des bénéficiaires.</b> Aucune photo ni aucun nom de femme accueillie ne sera publié sans son consentement écrit.</p>
-      <a class="btn b" href="mailto:caddih24@gmail.com?subject=Demande%20du%20dossier%20du%20centre%20de%20Bockle">Demander le dossier du projet</a>
-    </div>
-    <div>
-      <figure><img src="img/bockle-plan.jpg" alt="Plan de masse du centre de Bockle" loading="lazy" style="aspect-ratio:auto"><figcaption>Plan de masse · terrain d'environ 6 750 m² · repère GPS 9,2884° N, 13,4697° E</figcaption></figure>
-      <div class="grid2" style="margin-top:14px;gap:12px">
-        <figure><img src="img/bockle-entree.jpg" alt="Entrée et guérite" loading="lazy"><figcaption>Entrée et guérite</figcaption></figure>
-        <figure><img src="img/bockle-vue.jpg" alt="Vue d'ensemble" loading="lazy"><figcaption>Vue d'ensemble</figcaption></figure>
-      </div>
-    </div>
+<section id="bockle" class="alt"><div class="wrap grid2">
+  <div>
+    <div class="kicker" style="color:var(--blue)">Projet phare</div>
+    <h2>Le centre d'accueil de Bockle</h2>
+    <p class="lead"><i>« Berceau de l'espoir : là où renaissent les femmes oubliées »</i></p>
+    <p>Un lieu pour se mettre à l'abri, se soigner, se former et reprendre sa vie en main. Il s'adresse aux filles-mères, aux femmes victimes de violences, aux veuves et aux femmes malades ou en situation de handicap. Le terrain fait environ 6 750 m², son immatriculation est en cours, et les plans sont prêts. Il est prévu de le construire par tranches, pour un coût estimé à environ 250 millions de FCFA.</p>
+    <p class="note"><b>Protection des bénéficiaires.</b> Aucune photo ni aucun nom de femme accueillie ne sera publié sans son consentement écrit.</p>
+    <a class="btn b" href="mailto:caddih24@gmail.com?subject=Demande%20du%20dossier%20du%20centre%20de%20Bockle">Recevoir le dossier du projet</a>
   </div>
+  <figure><img src="img/bockle-vue.jpg" alt="Vue d'ensemble du futur centre de Bockle" loading="lazy"><figcaption>Vue d'ensemble du projet · infirmerie, dortoirs, salle polyvalente, réfectoire, château d'eau</figcaption></figure>
 </div></section>
 
-<section id="soutenir" class="alt"><div class="wrap">
-  <div class="kicker" style="color:var(--blue)">Soutenir CADDIH</div>
-  <h2>Quatre façons d'agir avec nous</h2>
-  <p class="lead">Philanthropes, entreprises, fondations, institutions, diaspora : chaque appui se transforme en action visible sur le terrain, et vous en recevez la preuve.</p>
-  <div class="grid2">
-    <div class="card"><h3>Parrainer une rentrée scolaire</h3><p>Vous financez ou offrez des lots de fournitures. Nos volontaires les remettent dans les écoles et vous recevez la liste des écoles servies, le nombre d'élèves et les photos.</p></div>
-    <div class="card"><h3>Parrainer des arbres</h3><p>Plants, sachets, outils et suivi. Nous vous indiquons le lieu de plantation et vous donnons des nouvelles des plants après la saison des pluies.</p></div>
-    <div class="card"><h3>Bâtir le centre de Bockle</h3><p>Un bâtiment, un équipement ou un lot de travaux. Le plan de masse et le descriptif sont prêts. Le dossier du projet est envoyé sur demande.</p></div>
-    <div class="card"><h3>Offrir du matériel ou un savoir-faire</h3><p>Brouettes, râteaux, gants, matériel de tournage, ordinateurs. Ou vos compétences : comptabilité, droit, santé, bâtiment, communication.</p></div>
-  </div>
-  <div class="card" style="margin-top:18px"><h3>Ce que nous garantissons à chaque partenaire</h3>
-    <ul><li>Un accord écrit qui précise l'objet de votre appui</li><li>Un compte rendu avec photos et justificatifs après l'action</li><li>Un interlocuteur unique : le coordonnateur de l'association</li><li>La visibilité que vous souhaitez, ou la discrétion si vous la préférez</li></ul>
-    <a class="btn b" href="mailto:caddih24@gmail.com">Écrire à CADDIH</a></div>
+<section id="faq"><div class="wrap">
+  <div class="kicker" style="color:var(--blue)">Vos questions</div>
+  <h2>Avant de vous engager</h2>
+  <div id="faqs"></div>
 </div></section>
 
-<section id="transparence"><div class="wrap">
-  <div class="kicker" style="color:var(--blue)">Transparence</div>
-  <h2>Une association déclarée et redevable</h2>
-  <p class="lead">Nous rendons compte de nos actions et de l'usage des dons. Nos comptes rendus d'activité sont disponibles sur demande.</p>
-  <div class="grid2">
-    <div class="card"><h3>Statut légal</h3><table>
-      <tr><td>Déclaration</td><td>Récépissé n° 151/RDA/D04.01/SAAJP</td></tr>
-      <tr><td>Délivré par</td><td>Préfecture de la Bénoué, le 9 décembre 2024</td></tr>
-      <tr><td>Cadre légal</td><td>Loi n° 90/053 du 19 décembre 1990 sur la liberté d'association</td></tr>
-      <tr><td>Siège social</td><td>Arrondissement de Garoua III</td></tr>
-      <tr><td>Adresse du siège</td><td>Chefferie traditionnelle de 3e degré de Sanguéré Paul</td></tr></table></div>
-    <div class="card"><h3>Nos engagements</h3><ul>
-      <li>Un compte rendu rédigé après chaque action</li><li>Des dons utilisés pour l'objet annoncé</li>
-      <li>La dignité et la vie privée des bénéficiaires respectées</li><li>Des financements légaux uniquement</li>
-      <li>Neutralité politique et religieuse</li></ul></div>
-  </div>
+<section id="transparence" class="alt"><div class="wrap grid2">
+  <div class="card"><h3>Statut légal</h3><table>
+    <tr><td>Déclaration</td><td>Récépissé n° 151/RDA/D04.01/SAAJP</td></tr>
+    <tr><td>Délivré par</td><td>Préfecture de la Bénoué, le 9 décembre 2024</td></tr>
+    <tr><td>Cadre légal</td><td>Loi n° 90/053 du 19 décembre 1990 sur la liberté d'association</td></tr>
+    <tr><td>Siège</td><td>Chefferie de 3e degré de Sanguéré Paul, Garoua III</td></tr></table></div>
+  <div class="card"><h3>Nos engagements</h3><ul>
+    <li>Un compte rendu après chaque action</li><li>Des dons utilisés pour l'objet annoncé</li><li>La dignité et la vie privée des bénéficiaires respectées</li>
+    <li>Des financements légaux uniquement</li><li>La neutralité politique et religieuse</li></ul></div>
 </div></section>
 
-<section class="alt" lang="en"><div class="wrap">
+<section lang="en"><div class="wrap">
   <div class="kicker" style="color:var(--blue)">In English</div>
   <h2>CADDIH in brief</h2>
-  <p>CADDIH (Cœur d'Appui pour le Développement, la Dignité et l'Intégrité de l'Humain) is a volunteer association based in Garoua, North Region, Cameroon. It was registered with the Bénoué Prefecture on 9 December 2024 (receipt No. 151/RDA/D04.01/SAAJP). Our motto is to raise awareness through action. Our volunteers:</p>
-  <ul><li>give school supplies to vulnerable pupils in 7 public schools: 93 pupils at the 2025 school start, 207 at the 2026 school start</li>
-  <li>plant trees on degraded land with local families and schoolchildren</li><li>clean markets, public buildings, health centres and streets</li>
-  <li>shoot short awareness films on drug addiction, reforestation and sanitation</li></ul>
-  <p><b>Flagship project:</b> a shelter and training centre in Bockle for vulnerable young mothers, women survivors of violence, widows and women living with illness or disability. The 6,750 m² site plan and building list are ready. The estimated cost is about 250 million CFA francs (roughly €380,000), to be built in phases. The land title is being registered. We are looking for partners to build it.</p>
-  <p>Contact: <a href="mailto:caddih24@gmail.com">caddih24@gmail.com</a> · +237 699 89 98 43. We reply in French or English and send the project file on request.</p>
+  <p>CADDIH is a volunteer association based in Garoua, North Region, Cameroon. It was registered with the Bénoué Prefecture on 9 December 2024 (receipt No. 151/RDA/D04.01/SAAJP). Our volunteers give school supplies to vulnerable pupils in 7 public schools (207 pupils at the 2026 school start, up from 93 a year earlier). They also plant trees, clean markets and health centres, and make short awareness films. Our flagship project is a shelter and training centre for vulnerable women in Bockle (estimated cost: about 250 million CFA francs, roughly €380,000, to be built in phases). Contact: caddih24@gmail.com · +237 699 89 98 43. We reply in French or English.</p>
 </div></section>
 
-<section id="contact"><div class="wrap">
-  <div class="kicker" style="color:var(--blue)">Nous rejoindre</div>
-  <h2>Deux heures de ton temps, et ton quartier change</h2>
-  <p class="lead">Viens nettoyer, planter ou jouer dans nos films avec nous. Donateurs, entreprises et bailleurs : écrivez-nous pour une rentrée scolaire, un parrainage d'arbres ou le centre de Bockle.</p>
-  <a class="btn g" href="https://wa.me/237699899843?text=Bonjour%20CADDIH%2C%20je%20souhaite%20vous%20rejoindre." target="_blank" rel="noopener">Écrire sur WhatsApp</a>
-  <a class="btn b" href="mailto:caddih24@gmail.com">caddih24@gmail.com</a>
-  <a class="btn b" href="tel:+237699899843">+237 699 89 98 43</a>
-  <a class="btn b" href="https://www.facebook.com/profile.php?id=61571437178495" target="_blank" rel="noopener">Page Facebook</a>
-  <p style="margin-top:18px"><a href="https://wa.me/?text=CADDIH%20%3A%20nous%20sensibilisons%20par%20les%20actes%20%C3%A0%20Garoua.%20https%3A%2F%2Fcaddih24-code.github.io%2F" target="_blank" rel="noopener">Partager sur WhatsApp</a> ·
-  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcaddih24-code.github.io%2F" target="_blank" rel="noopener">Partager sur Facebook</a></p>
+<section id="rejoindre" class="alt"><div class="wrap grid2">
+  <div>
+    <div class="kicker" style="color:var(--blue)">Je m'engage</div>
+    <h2>Votre place vous attend dans l'équipe</h2>
+    <p class="lead">Remplissez ces quatre champs. Le bouton ouvre WhatsApp avec votre message déjà écrit : il ne vous reste qu'à l'envoyer.</p>
+    <p>Vous préférez appeler ? <b>+237 699 89 98 43</b><br>Par e-mail : <b>caddih24@gmail.com</b></p>
+    <p><a href="https://www.facebook.com/profile.php?id=61571437178495" target="_blank" rel="noopener">Suivre CADDIH sur Facebook</a> · <a href="https://wa.me/?text=CADDIH%20%3A%20nous%20sensibilisons%20par%20les%20actes%20%C3%A0%20Garoua.%20https%3A%2F%2Fcaddih24-code.github.io%2F" target="_blank" rel="noopener">Partager le site sur WhatsApp</a></p>
+  </div>
+  <form class="vol" id="vol">
+    <div><label for="nom">Votre nom</label><input id="nom" required autocomplete="name"></div>
+    <div><label for="quartier">Votre quartier ou votre ville</label><input id="quartier" required></div>
+    <div><label for="pole">Ce qui vous attire</label><select id="pole">
+      <option>Salubrité et volontariat</option><option>Éducation des élèves</option><option>Reboisement</option><option>Santé communautaire</option><option>Protection des femmes</option><option>Courts métrages</option><option>Parrainer un élève</option><option>Partenariat entreprise ou bailleur</option></select></div>
+    <div><label for="dispo">Votre disponibilité</label><select id="dispo"><option>2 heures par mois</option><option>Un samedi par mois</option><option>Plusieurs fois par mois</option><option>À distance (diaspora, compétences)</option></select></div>
+    <button class="btn g" type="submit" style="border:0;font-size:1rem;cursor:pointer">Envoyer sur WhatsApp</button>
+  </form>
 </div></section>
+
+<a class="sticky-cta" href="#rejoindre">Je m'engage</a>
 
 <footer><div class="wrap">
-  <b>CADDIH</b> · Cœur d'Appui pour le Développement, la Dignité et l'Intégrité de l'Humain<br>
-  « Chaque geste compte, et chaque geste est prouvé. »
+  <b>CADDIH</b> · Cœur d'Appui pour le Développement, la Dignité et l'Intégrité de l'Humain<br>« Chaque geste compte, et chaque geste est prouvé. »
   <div class="legal">Association déclarée · Récépissé n° 151/RDA/D04.01/SAAJP du 9 décembre 2024 · Préfecture de la Bénoué<br>
   Siège : Chefferie de Sanguéré Paul, Garoua III, Région du Nord, Cameroun · <a href="mailto:caddih24@gmail.com">caddih24@gmail.com</a> · +237 699 89 98 43<br>© 2026 CADDIH · Mis à jour le 1er décembre 2026</div>
 </div></footer>
+
+<script>
+{
+const faq=[
+ ["Je n'ai pas beaucoup de temps. Puis-je quand même aider ?","Oui. Deux heures par mois suffisent pour participer à une sortie de salubrité. Vous choisissez votre rythme."],
+ ["Faut-il des compétences particulières ?","Non. Le matériel (gilet, gants, outils) est fourni et l'équipe vous accompagne. Si vous avez une compétence (santé, comptabilité, droit, vidéo, enseignement), elle sera précieuse."],
+ ["CADDIH est-elle une association reconnue ?","Oui. CADDIH est une association déclarée à la Préfecture de la Bénoué : récépissé n° 151/RDA/D04.01/SAAJP du 9 décembre 2024, conformément à la loi n° 90/053."],
+ ["Comment savoir à quoi sert mon soutien ?","Après chaque action, nous rédigeons un compte rendu avec des photos. Chaque partenaire reçoit la preuve de l'usage de son appui : liste des écoles servies, nombre d'élèves, lieux de plantation."],
+ ["Je vis hors de Garoua ou à l'étranger. Puis-je agir ?","Oui : en parrainant un élève, en offrant du matériel, en partageant nos actions ou en mettant vos compétences à disposition à distance."],
+ ["CADDIH fait-elle de la politique ou de la religion ?","Non. CADDIH est neutre sur le plan politique et religieux. Nous travaillons avec toutes les communautés."],
+ ["Comment protégez-vous les personnes aidées ?","Nous ne publions aucune photo ni aucun nom de victime, et nous demandons le consentement écrit des parents pour les images d'enfants."]
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+document.getElementById('faqs').innerHTML=faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+document.getElementById('faqld').textContent=JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":faq.map(([q,a])=>({"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}}))});
+document.getElementById('vol').addEventListener('submit',e=>{e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const msg=`Bonjour CADDIH, je souhaite m'engager.\nNom : ${v('nom')}\nQuartier/ville : ${v('quartier')}\nIntérêt : ${v('pole')}\nDisponibilité : ${v('dispo')}`;
+ window.location.href='https://wa.me/237699899843?text='+encodeURIComponent(msg);});
+}
+</script>
 </body>
 </html>
