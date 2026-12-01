@@ -1,0 +1,29 @@
+name: Publier sur caddih.surge.sh
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Préparer les fichiers du site
+        run: |
+          mkdir dist
+          cp -r index.html favicon.png robots.txt sitemap.xml img video dist/
+      - name: Publier sur Surge
+        env:
+          SURGE_LOGIN: ${{ secrets.SURGE_LOGIN }}
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
+          SURGE_PASSWORD: ${{ secrets.SURGE_PASSWORD }}
+        run: |
+          if [ -z "$SURGE_LOGIN" ]; then echo "Secret SURGE_LOGIN manquant : rien n'est publié."; exit 1; fi
+          if [ -z "$SURGE_TOKEN" ]; then
+            SURGE_TOKEN=$(curl -s -X POST -u "$SURGE_LOGIN:$SURGE_PASSWORD" https://surge.surge.sh/token | python3 -c "import sys,json;print(json.load(sys.stdin)['token'])")
+            export SURGE_TOKEN
+          fi
+          npx --yes surge ./dist caddih.surge.sh
